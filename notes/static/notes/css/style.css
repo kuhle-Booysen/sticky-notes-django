@@ -1,0 +1,33 @@
+body {
+    background-color: #f4f1ea;
+}
+
+.navbar {
+    background-color: #2b2b2b;
+}
+
+.sticky-note {
+    background-color: #fff8b3;
+    border-radius: 4px;
+    box-shadow: 3px 4px 8px rgba(0, 0, 0, 0.15);
+    transform: rotate(-1deg);
+    transition: transform 0.15s ease-in-out;
+}
+
+.sticky-note:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.sticky-note:hover {
+    transform: rotate(0deg) scale(1.02);
+}
+
+.sticky-note h5 {
+    font-weight: 700;
+    word-break: break-word;
+}
+
+.sticky-note p {
+    white-space: pre-wrap;
+    word-break: break-word;
+}
